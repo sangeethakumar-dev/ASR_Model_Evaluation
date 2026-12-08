@@ -1,4 +1,3 @@
-
 # Environment variables
 .env
 
@@ -9,9 +8,8 @@ venv/
 __pycache__/
 *.py[cod]
 
-# Local captured images
-media/moi_images/*
-!media/moi_images/.gitkeep
+# Media files
+media/
 
 # IDE
 .vscode/
