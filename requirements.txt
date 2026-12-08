@@ -1,0 +1,19 @@
+
+# Existing ASR project dependencies
+websockets>=14
+pandas
+soundfile
+
+# Environment configuration
+python-dotenv>=1.0,<2.0
+
+# MongoDB integration
+pymongo[srv]>=4.10,<5.0
+
+# Data validation
+pydantic>=2.9,<3.0
+
+# Gemini integration
+google-genai>=1.0,<4.0
+
+streamlit>=1.40

@@ -1,0 +1,17 @@
+
+# Environment variables
+.env
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local captured images
+media/moi_images/*
+!media/moi_images/.gitkeep
+
+# IDE
+.vscode/
